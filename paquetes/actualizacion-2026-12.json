@@ -1,0 +1,48 @@
+{
+  "format": "consultamed-content",
+  "formatVersion": 1,
+  "id": "actualizacion-2026-12",
+  "version": "2026.12",
+  "title": "Actualización de diciembre de 2026",
+  "published": "2026-12-01",
+  "notes": "Semaglutida: se agrega la neuropatía óptica isquémica anterior no arterítica como evento adverso muy raro (fuente primaria EMA).",
+  "drugs": [
+    {
+      "adult": "DM2: 0.25 mg SC semanal por 4 semanas, después 0.5 mg; aumentar a 1 mg (hasta 2 mg) según control. Obesidad: titular hasta 2.4 mg semanal.",
+      "adverse": "Náusea, vómito, diarrea; pancreatitis, colelitiasis. Neuropatía óptica isquémica anterior no arterítica (NOIA-NA), muy rara (hasta 1 de cada 10,000): ante pérdida súbita de la visión, suspender y referir a oftalmología.",
+      "contraindications": "Antecedente personal o familiar de carcinoma medular de tiroides o MEN2, embarazo.",
+      "group": "metabolico",
+      "id": "semaglutida",
+      "isAntibiotic": false,
+      "keywords": [
+        "arglp1",
+        "diabetes",
+        "obesidad"
+      ],
+      "name": "Semaglutida",
+      "pregnancy": "Contraindicada (suspender 2 meses antes de buscar embarazo).",
+      "presentations": [
+        "Pluma 0.25/0.5 mg",
+        "Pluma 1 mg"
+      ],
+      "references": [
+        {
+          "title": "EMA PRAC: NAION is a very rare side effect of semaglutide medicines (Ozempic, Rybelsus, Wegovy)",
+          "url": "https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy",
+          "year": "2025"
+        }
+      ],
+      "sig": {
+        "dose": "0.25 mg",
+        "duration": "4 semanas y después 0.5 mg semanal",
+        "frequency": "una vez por semana",
+        "route": "subcutánea"
+      },
+      "notes": "Suspender si se confirma NOIA-NA."
+    }
+  ],
+  "guides": [],
+  "icd10": [],
+  "removedDrugIDs": [],
+  "removedGuideIDs": []
+}
